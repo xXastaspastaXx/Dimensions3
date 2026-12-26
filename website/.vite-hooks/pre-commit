@@ -1,1 +1,4 @@
-vp staged
+if ! git diff --cached --quiet -- website/; then
+  cd website
+  vp staged
+fi
