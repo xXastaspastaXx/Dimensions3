@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1782414474882,
+      "tag": "0000_omniscient_yellowjacket",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785124158022,
+      "tag": "0001_rare_bromley",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1785271220028,
+      "tag": "0002_slimy_shockwave",
+      "breakpoints": true
+    }
+  ]
+}
